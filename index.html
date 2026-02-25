@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Aroma Candle Shop</title>
+
+<style>
+body {font-family:Tahoma;background:#fff8f0;margin:0;}
+header {background:linear-gradient(to right,#d4a373,#b08968);
+color:white;text-align:center;padding:20px;}
+nav {background:#faedcd;padding:10px;text-align:center;}
+nav a {margin:15px;text-decoration:none;color:#6c584c;font-weight:bold;}
+nav a:hover {color:#bc6c25;}
+.container {padding:30px;text-align:center;}
+
+.product {
+background:white;
+width:220px;
+display:inline-block;
+margin:15px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.product:hover {
+transform:scale(1.05);
+}
+
+.product img {
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.price {color:#bc6c25;font-weight:bold;}
+
+button {
+background:#dda15e;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover {background:#bc6c25;}
+
+footer {background:#d4a373;color:white;text-align:center;padding:10px;margin-top:30px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🕯️ Aroma Candle Shop</h1>
+<p>เทียนหอมอโรมา กลิ่นหอมผ่อนคลาย</p>
+</header>
+
+<nav>
+<a href="index.html">หน้าแรก</a>
+<a href="register.html">สมัครสมาชิก</a>
+<a href="order.html">สั่งซื้อ</a>
+<a href="payment.html">ชำระเงิน</a>
+</nav>
+
+<div class="container">
+
+<div class="product">
+<img src="lavender.jpg" alt="ลาเวนเดอร์">
+<h3>ลาเวนเดอร์</h3>
+<p class="price">199 บาท</p>
+<button onclick="location.href='order.html'">สั่งซื้อ</button>
+</div>
+
+<div class="product">
+<img src="vanilla.jpg" alt="วานิลลา">
+<h3>วานิลลา</h3>
+<p class="price">189 บาท</p>
+<button onclick="location.href='order.html'">สั่งซื้อ</button>
+</div>
+
+<div class="product">
+<img src="rose.jpg" alt="กุหลาบ">
+<h3>กุหลาบ</h3>
+<p class="price">209 บาท</p>
+<button onclick="location.href='order.html'">สั่งซื้อ</button>
+</div>
+
+<div class="product">
+<img src="lemon.jpg" alt="เลมอน">
+<h3>เลมอน</h3>
+<p class="price">179 บาท</p>
+<button onclick="location.href='order.html'">สั่งซื้อ</button>
+</div>
+
+</div>
+
+<footer>© 2026 Aroma Candle Shop</footer>
+
+</body>
+</html>
